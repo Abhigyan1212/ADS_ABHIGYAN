@@ -10,6 +10,7 @@
 | [0014-longest-common-prefix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0046-permutations](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0048-rotate-image) |
 | [0088-merge-sorted-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0088-merge-sorted-array) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0414-third-maximum-number](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0414-third-maximum-number) |
@@ -248,6 +249,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0048-rotate-image) |
 | [0832-flipping-an-image](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0832-flipping-an-image) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -293,6 +295,7 @@
 | [0002-add-two-numbers](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0292-nim-game) |
