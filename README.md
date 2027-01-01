@@ -274,6 +274,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0367-valid-perfect-square) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -509,4 +510,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
